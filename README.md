@@ -1,6 +1,4 @@
-<h1 align="center">
-  <img src="./profile-header.svg" width="720" alt="Abderezzak Djamel · razak-tech">
-</h1>
+# Abderezzak Djamel
 
 **Computer science student at FGES, Université Catholique de Lille.** I build desktop apps and developer tools, and I’m studying cybersecurity fundamentals with an interest in networking, Linux, and cryptography.
 
